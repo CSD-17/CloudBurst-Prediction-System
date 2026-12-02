@@ -49,7 +49,7 @@ CloudBurst-Predictor/
 
 ## Project Features and Functionality ✨
 
-- **Live Risk Classification:** Automatically approximates the user's location from their IP address (ip-api.com), retrieves current temperature, apparent temperature, humidity, wind speed, wind bearing, visibility and pressure from Open-Meteo, and predicts High Risk / No Risk.
+- **Live Risk Classification:** Automatically approximates the user's location from their IP address (ip-api.com), retrieves current temperature, apparent temperature, humidity, wind speed, wind bearing, visibility and pressure from Open-Meteo, and predicts High Risk /Elevated /No Risk.
 - **Manual Fallback:** `CloudBurst_manual_backup.py` lets the user enter the seven readings by hand.
 - **Interactive Web Interface:** Built with Streamlit for real-time, accessible predictions.
 - **Validated Methodology:** Model choice supported by both a large-scale proxy-labeled evaluation and an independent real-observation validation study using genuine NOAA station data.
