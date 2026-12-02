@@ -18,7 +18,10 @@ CloudBurst is a machine learning-based weather risk prediction system that class
 1. A **proxy risk label** engineered from four meteorologically-supported correlates of atmospheric instability (humidity, pressure, visibility, wind speed), evaluated against seven classification algorithms on a large (94,602-row) public hourly weather dataset.
 2. An independently constructed **real-observation validation dataset**, built by decoding raw hourly station reports from the NOAA Integrated Surface Database (ISD) across India's Himalayan cloudburst-prone belt, used to test whether the model's performance holds up against genuinely measured rainfall data rather than an engineered label alone.
 
-Random Forest was selected as the final model based on its consistent performance across both evaluations, and is deployed as a Streamlit web application that automatically detects the user's location, fetches live weather conditions, and classifies cloudburst risk (High Risk / No Risk) in real time, with no manual data entry.
+Random Forest was selected as the final model based on its consistent performance across both evaluations, and is deployed as a Streamlit web application that automatically detects the user's location, fetches live weather conditions, and classifies cloudburst risk in three risk outcomes:
+  - High Risk
+  - Elevated
+  - No Cloudburst Risk, with no manual data entry.
 
 ## Tech Stack 💻
 - **Language:** Python 3
@@ -69,7 +72,7 @@ Trained Model (cbmodel.pkl)
 Streamlit Web App (IP-based location -> live weather from Open-Meteo -> unit conversion)
         |
         v
-Risk Prediction (High Risk / No Risk)
+Risk Prediction (High Risk,Elevated,No Cloudburst Risk)
 ```
 
 ## Methodology Summary 🧪
